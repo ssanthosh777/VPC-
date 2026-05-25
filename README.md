@@ -1,6 +1,6 @@
 # Ex 4 Deployment and configuration of a Private Cloud in AWS
-## NAME: NAVEEN KUMAR R
-## REG NO: 212223230139
+## NAME: SANTHOSH S
+## REG NO: 212224100052
 
 ## Aim:
 To set up of a Private Cloud in AWS.
